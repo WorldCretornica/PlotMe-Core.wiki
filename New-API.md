@@ -11,15 +11,15 @@
 ## Folder Structure
 
 * Bukkit
-* Bukkit\Listeners
-* Bukkit\Commands
+ * Bukkit\Listeners
+ * Bukkit\Commands
 * Sponge
-* Sponge\Listeners
-* Sponge\Commands
+ * Sponge\Listeners
+ * Sponge\Commands
 * [...]
 * Core
-* Core\API
-* Core\Managers
+ * Core\API
+ * Core\Managers
 
 ## Class hierarchy
 
