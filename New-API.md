@@ -24,7 +24,7 @@
 ## Class hierarchy
 
 * ServerType - Interface object that will be filled with the server type specific object to bridge
-** BukkitServer
-** SpongeServer
+* * BukkitServer
+* * SpongeServer
 * PlotMe
-** Plots
+* * Plots
